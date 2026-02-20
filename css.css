@@ -1,0 +1,23 @@
+nav{
+    position: fixed;
+    top: 0;
+    display: inline-block;
+    width: 100%;
+    background-color:#f1f1f1;
+}
+nav a{
+width: 22%;
+display:inline-block;
+color:#000;
+text-align: center;
+padding: 14px 16px;
+}
+nav a.active{
+    background-color: #04AA6d;
+    color:white;
+    margin: 0;
+}
+nav a:hover:not(.active){
+    background-color: aqua;
+    color: white;
+}
